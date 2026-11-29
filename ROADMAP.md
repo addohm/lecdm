@@ -78,6 +78,9 @@ dragging. No trips to Blizzard's settings window or Edit Mode.
 - Since the alpha: Blizzard's own buff icons and timer bars hidden by default (2026-11-21: only
   what the player sets up shows); how a buff looks while up and while missing, the running-out
   and going-into-combat sounds (2026-11-22).
+- **0.9.1-alpha (2026-11-29), the second alpha:** the parity checklist below, samples and
+  tick-box menus (2026-11-23), Blizzard's timer bars in one column in Lecdm's look and size
+  (2026-11-24 to 2026-11-28).
 
 ## Next
 
@@ -89,7 +92,8 @@ dragging. No trips to Blizzard's settings window or Edit Mode.
 3. **The update script** (`tools/update_data.cmd`, like leProfit's: pull, regenerate
    `BuffData.lua`, test, commit, install), now that Lecdm has generated data: when the owner
    asks for it.
-4. **Release:** the first upload to CurseForge and Wago (LISTING.md), then a beta.
+4. **Release:** 0.9.1-alpha is the first upload to CurseForge and Wago (LISTING.md; the owner
+   uploads); a beta once TESTING.md's items are tried in game.
 
 ## Parity checklist
 

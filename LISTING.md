@@ -62,6 +62,8 @@ plenty is still to come. Reports of anything wrong or missing are very welcome.
   only on cooldown, and the others close up; faded or glowing while on cooldown; only in a
   stance or form, or only with a talent.
 - Drag icons into order in the window's preview; right-click one for its settings.
+- Three samples of the spell picked (ready, on cooldown, proc), drawn with its look: right-click
+  one for a menu of tick boxes.
 - Add spells from a checklist: Blizzard's list, your spellbook, your trinkets and on-use gear,
   and potions, healthstones and other usable items in your bags (with the count); "best in
   your bags" (one icon for the best potion or healthstone you carry); or by ID;
@@ -88,6 +90,8 @@ plenty is still to come. Reports of anything wrong or missing are very welcome.
 
 - **Buff groups** show any buff on you, whoever cast it (another priest's Fortitude, world
   buffs, procs), while it's up, as **icons** or **timer bars**.
+- Three samples of the buff picked (while up, fading, missing), drawn with its look: right-click
+  one for a menu of tick boxes.
 - **Keep up** buffs get a fixed place: a copy with a glow while you're missing it, in full
   colour, grey or dimmed red.
 - Buffs can show **grey** or **faded** while they're up, so a missing one stands out; icons
@@ -181,6 +185,29 @@ The minimap button and the game's addon menu by the minimap open the options too
 ---
 
 ## Release notes
+
+### 0.9.1-alpha (2026-11-29)
+
+After updating, fully restart the game (not just `/reload`): this version adds files.
+
+- **Simpler to set up:** three samples of the spell or buff you pick (ready, on cooldown,
+  proc; up, fading, missing), drawn with its look, and a right-click menu of tick boxes. Pages
+  open with what's on the bar or group; the rest is behind "Show them".
+- **Buffs:** grey and faded while up, back to full colour at your warning time (in combat
+  too); a kept-up buff's place while missing in full colour, grey or dimmed red. Lecdm's own
+  list of buffs for every class, with every rank and group version, world buffs, consumables
+  and weapon enchants. Stack bars and glows at a number of stacks.
+- **Sounds:** as a buff runs out, and going into combat without a buff you keep up; all of
+  Blizzard's Cooldown Manager's sounds; the name on screen with them.
+- **Icon bars:** timer bars, charges, "best in your bags", a spell's own buff on its icon,
+  stance, form and talent conditions, shapes, fonts, rows and overflow, anchoring, the swing
+  timer, a press highlight, tooltips.
+- **New:** the interrupt bar; glows on your action buttons by rule; when to show (solo, party,
+  raid, dungeon, mounted, resting...); saved styles; import and export; a bar or group the same
+  in every profile.
+- **Blizzard's icons and timer bars** are hidden by default. Taken in, the timer bars stack in
+  one column, in Lecdm's look and size.
+- Fixed: "Hide them" didn't keep Blizzard's icons hidden after logging in.
 
 ### 0.9.0-alpha (2026-11-21)
 

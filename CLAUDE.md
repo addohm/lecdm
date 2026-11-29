@@ -17,9 +17,10 @@ something similar. EllesmereUI's Cooldown Manager is the feature reference: it's
 reserved", so ideas only, never its code, and it's never named in the addon or its docs for
 players.
 
-Now: 0.9.0-alpha (2026-11-21), the first alpha: icon bars, buff groups, Blizzard's icons
-taken in, alerts, looks and visibility, profiles, diagnostics. Test build 1 (in game,
-2026-11-20) confirmed what the plan relies on (TESTING.md).
+Now: 0.9.1-alpha (2026-11-29), the second alpha and the first upload: the parity checklist
+(ROADMAP.md) on top of 0.9.0-alpha's icon bars, buff groups, Blizzard's icons taken in, alerts,
+looks and visibility, profiles, diagnostics. Test build 1 (in game, 2026-11-20) confirmed what
+the plan relies on; most of the rest is still to try in game (TESTING.md).
 
 ## Layout
 

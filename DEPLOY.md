@@ -38,8 +38,10 @@ published on both CurseForge and Wago with LISTING.md's text (avatar `art/lecdm-
 banner `art/lecdm-banner.png`). The art comes from `art/make_logo.py` (Pillow; the Inter fonts
 in `.scratch/fonts`). Between releases the version is `<next>-dev`.
 
-- 0.9.0-alpha, 2026-11-21: `release/Lecdm-0.9.0-alpha.zip`, tag `v0.9.0-alpha`. Not uploaded
-  yet (no upload key here: the owner uploads).
+- 0.9.0-alpha, 2026-11-21: `release/Lecdm-0.9.0-alpha.zip`, tag `v0.9.0-alpha`. Not uploaded.
+- 0.9.1-alpha, 2026-11-29: `release/Lecdm-0.9.1-alpha.zip`, tag `v0.9.1-alpha`; the first
+  upload, as an alpha on both sites (no upload key here: the owner uploads). It adds files, so
+  players fully restart the game after updating.
 
 ## Configuration
 

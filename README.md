@@ -8,7 +8,7 @@ your debuffs on the target, and sounds and glows that work in combat, all laid o
 your way from one window. It builds on what Blizzard's Cooldown Manager knows instead of fighting
 it: no Edit Mode trips, no forced reloads, nothing read that the game hides.
 
-**Status:** 0.9.0-alpha (2026-11-21), the first alpha. The core is tried in game, in the open
+**Status:** 0.9.1-alpha (2026-11-29), the second alpha. The core is tried in game, in the open
 world and in dungeons (TESTING.md lists what's confirmed); the rest is checked against a
 stand-in for the Forever API. The plan and what's next are in [ROADMAP.md](ROADMAP.md).
 
